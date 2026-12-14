@@ -1,0 +1,27 @@
+sku,product_name,brand,pack_size,category_id,category
+UNGA-2KG,Maize flour 2 kg,Mavuno,2 kg,1,Flour & grains
+UNGA-1KG,Maize flour 1 kg,Mavuno,1 kg,1,Flour & grains
+WHEAT-2KG,Wheat flour 2 kg,Kifaru,2 kg,1,Flour & grains
+RICE-2KG,Pishori rice 2 kg,Kifaru,2 kg,1,Flour & grains
+OIL-1L,Cooking oil 1 l,Jua,1 l,2,Cooking oil & fats
+OIL-3L,Cooking oil 3 l,Jua,3 l,2,Cooking oil & fats
+SUGAR-1KG,Sugar 1 kg,Tamu,1 kg,3,"Sugar, tea & drinks"
+SUGAR-2KG,Sugar 2 kg,Tamu,2 kg,3,"Sugar, tea & drinks"
+TEA-250G,Black tea leaves 250 g,Kifaru,250 g,3,"Sugar, tea & drinks"
+SODA-500ML,Fizzy drink 500 ml,Baridi,500 ml,3,"Sugar, tea & drinks"
+MILK-500ML,Fresh milk 500 ml,Maziwa Bora,500 ml,4,Dairy & eggs
+MILK-LL-1L,Long-life milk 1 l,Maziwa Bora,1 l,4,Dairy & eggs
+YOGHURT-500ML,Yoghurt 500 ml,Maziwa Bora,500 ml,4,Dairy & eggs
+EGGS-30,"Eggs, tray of 30",Kuku Farm,30 pcs,4,Dairy & eggs
+BREAD-400G,White bread 400 g,Kifaru,400 g,5,Bakery
+BREAD-600G,Brown bread 600 g,Kifaru,600 g,5,Bakery
+TOMATO-1KG,Tomatoes 1 kg,Loose,1 kg,6,Fruit & vegetables
+SUKUMA-BUNCH,"Sukuma wiki, 1 bunch",Loose,1 bunch,6,Fruit & vegetables
+BANANA-1KG,Bananas 1 kg,Loose,1 kg,6,Fruit & vegetables
+SOAP-800G,Bar soap 800 g,Safi,800 g,7,Household
+DETERGENT-1KG,Washing powder 1 kg,Safi,1 kg,7,Household
+TISSUE-10,"Toilet tissue, 10 rolls",Kifaru,10 rolls,7,Household
+TOOTHPASTE-100G,Toothpaste 100 g,Nyota,100 g,8,Personal care
+LOTION-400ML,Body lotion 400 ml,Nyota,400 ml,8,Personal care
+CRISPS-150G,Potato crisps 150 g,Kifaru,150 g,9,Snacks
+MANDAZI-MIX-1KG,Mandazi mix 1 kg,Kifaru,1 kg,,
